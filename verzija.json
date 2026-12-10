@@ -1,0 +1,10 @@
+{
+  "verzija": "5.2",
+  "naslov": "Verzija 5.2",
+  "datum": "2026-12-10",
+  "novosti": "Verzija 5.2\n• Aplikacija sama provjerava ima li nova verzija i nudi da je instalira jednim klikom (Postavke → Provjeri ažuriranja).\n• Nova verzija se instalira tiho, a aplikacija se nakon toga sama ponovo otvori. Podaci o radnicima ostaju netaknuti.\n• Sitna poboljšanja stabilnosti i brzine.",
+  "fajl": "MaticnaKnjigaRadnika-Setup.exe",
+  "velicina": 2918699,
+  "sha256": "27aa7834d8b4b8e99ec806cae91e81cc0bc46a019c6794a9ba0b8046ddcf2315",
+  "izvor": "00e0f6f50221518337a9bfc2b71bad045e066bcb"
+}
