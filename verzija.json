@@ -1,10 +1,10 @@
 {
-  "verzija": "5.2",
-  "naslov": "Verzija 5.2",
-  "datum": "2026-12-10",
-  "novosti": "Verzija 5.2\n• Aplikacija sama provjerava ima li nova verzija i nudi da je instalira jednim klikom (Postavke → Provjeri ažuriranja).\n• Nova verzija se instalira tiho, a aplikacija se nakon toga sama ponovo otvori. Podaci o radnicima ostaju netaknuti.\n• Sitna poboljšanja stabilnosti i brzine.",
+  "verzija": "5.3",
+  "naslov": "Verzija 5.3",
+  "datum": "2026-12-24",
+  "novosti": "Verzija 5.3\n• Potvrde: na svakoj potvrdi je sada uvod „Na osnovu člana 169. Zakona o upravnom postupku FBiH … izdaje se slijedeća:“ (tekst se može mijenjati u Predlošci → Rješenje o odsustvu i potvrda).\n• Obračun radnog staža: stavke staža sada imaju 15 redova za upis poslodavaca, a kad se popune, automatski se dodaju novi.",
   "fajl": "MaticnaKnjigaRadnika-Setup.exe",
-  "velicina": 2918699,
-  "sha256": "27aa7834d8b4b8e99ec806cae91e81cc0bc46a019c6794a9ba0b8046ddcf2315",
-  "izvor": "00e0f6f50221518337a9bfc2b71bad045e066bcb"
+  "velicina": 2920341,
+  "sha256": "5e17ec707c0ffbdbc5aa6832872a00bb18f47e4c55d54815f68af93e3ef7d45e",
+  "izvor": "0cc477d2d0289db7e80a207cc656710db8c3b9a5"
 }
