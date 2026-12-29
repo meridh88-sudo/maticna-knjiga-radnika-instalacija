@@ -1,10 +1,10 @@
 {
-  "verzija": "5.4",
-  "naslov": "Verzija 5.4",
+  "verzija": "5.5",
+  "naslov": "Verzija 5.5",
   "datum": "2026-12-29",
-  "novosti": "Verzija 5.4\n• Uvoz radnika sada prima i JSON fajlove (izvoz iz drugih programa): Uvoz → odaberite .json fajl.\n• Aplikacija sama prepozna kolone (i nazive na engleskom, npr. firstName, dateOfBirth), a radnici koji već postoje (isti JMBG) ostaju netaknuti – dodaju se samo novi.",
+  "novosti": "Verzija 5.5\n• Rješenje o godišnjem odmoru sada staje na jednu stranicu: „Dostavljeno“ je lijevo, a potpis direktora desno, u istoj visini.\n• Isto je urađeno i za rješenje o plaćenom/neplaćenom odsustvu.",
   "fajl": "MaticnaKnjigaRadnika-Setup.exe",
-  "velicina": 2933800,
-  "sha256": "da249afa1b4c67c97fc04f5060869f0f1686adac39f1e251c339a6bb3af909b2",
-  "izvor": "8181288f7a2744edc15d593c3e3558443b47972c"
+  "velicina": 2932437,
+  "sha256": "d4c8fc03e96becbb24d81b785d9f646f84fa4309440b39de0535e18dfa24502c",
+  "izvor": "220b993e3043f7c301a53a798d7b6be0dcc6bccc"
 }
