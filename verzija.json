@@ -1,10 +1,10 @@
 {
-  "verzija": "5.3",
-  "naslov": "Verzija 5.3",
-  "datum": "2026-12-24",
-  "novosti": "Verzija 5.3\n• Potvrde: na svakoj potvrdi je sada uvod „Na osnovu člana 169. Zakona o upravnom postupku FBiH … izdaje se slijedeća:“ (tekst se može mijenjati u Predlošci → Rješenje o odsustvu i potvrda).\n• Obračun radnog staža: stavke staža sada imaju 15 redova za upis poslodavaca, a kad se popune, automatski se dodaju novi.",
+  "verzija": "5.4",
+  "naslov": "Verzija 5.4",
+  "datum": "2026-12-29",
+  "novosti": "Verzija 5.4\n• Uvoz radnika sada prima i JSON fajlove (izvoz iz drugih programa): Uvoz → odaberite .json fajl.\n• Aplikacija sama prepozna kolone (i nazive na engleskom, npr. firstName, dateOfBirth), a radnici koji već postoje (isti JMBG) ostaju netaknuti – dodaju se samo novi.",
   "fajl": "MaticnaKnjigaRadnika-Setup.exe",
-  "velicina": 2920341,
-  "sha256": "5e17ec707c0ffbdbc5aa6832872a00bb18f47e4c55d54815f68af93e3ef7d45e",
-  "izvor": "0cc477d2d0289db7e80a207cc656710db8c3b9a5"
+  "velicina": 2933800,
+  "sha256": "da249afa1b4c67c97fc04f5060869f0f1686adac39f1e251c339a6bb3af909b2",
+  "izvor": "8181288f7a2744edc15d593c3e3558443b47972c"
 }
